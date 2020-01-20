@@ -50,3 +50,91 @@ The returned data is:
   }
 }
 ```
+
+Let's link the book in our library calling our `linkBook()` function:
+
+```graphql
+mutation {
+  linkBook(libraryId: 0, bookId: 0) {
+    name
+  }
+}
+```
+
+And now, lets make a full query to get the libraries, books and authors:
+
+```graphql
+query {
+  libraries {
+    id,
+    name,
+    books {
+      id,
+      title,
+      number,
+      author {
+        firstname,
+        lastname
+      }
+    }
+  }
+}
+```
+
+The result is:
+
+```graphql
+{
+  "data": {
+    "libraries": [
+      {
+        "id": "0",
+        "name": "New York Public Library",
+        "books": [
+          {
+            "id": "0",
+            "title": "The Da Vinci Code",
+            "number": 1,
+            "author": {
+              "firstname": "Dan",
+              "lastname": "Brown"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+To finish this tutorial, let's make a filtered request to GraphQL and check the result:
+
+```graphql
+query {
+  library(libraryId: 1) {
+    name,
+    books {
+        title
+    }
+  }
+}
+```
+
+The result is:
+
+```graphql
+{
+  "data": {
+    "library": {
+      "name": "New York Public Library",
+      "books": [
+        {
+          "title": "The Da Vinci Code"
+        }
+      ]
+    }
+  }
+}
+```
+
+Congratulations! We finished our tutorial. Thanks for follow this tutorial and good luck for your purposes! Bye!

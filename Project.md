@@ -25,6 +25,6 @@ Almost done. We will create our entrypoint file called by `index.js` inside the 
 \- package.json
 ```
 
-Very well. Let's go to the next step that will introduce the basic of GraphQL schemas.
-- Next: [[Schema]]
+Very well. In the next step we configure our ExpressJS.
+- Next: [[Rest API]]
 - Previous: [[Home]]

@@ -16,7 +16,7 @@ Let's configure the `start` command for NPM to test out API. For it, open the `p
 }
 ```
 
-So now, open the command line in the project root folder and just type `npm start`.
+So now, open the command line in the project root folder and just type `$ npm start`.
 
 It is all for this step! Easy isn't it? In the next step we will introduce the basic of GraphQL schemas.
 - Next: [[Schema]]

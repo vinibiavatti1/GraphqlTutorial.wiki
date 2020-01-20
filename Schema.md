@@ -20,7 +20,7 @@ app.listen(3000, () => console.log('Express running on port 3000'));
 //
 ```
 
-So now, we will create the schema using the `buildSchema()` function available thought the GraphQL. Our schema will follow the structure below:
+So now, we will create the schema using the `buildSchema()` function available though the GraphQL. Our schema will follow the structure below:
 
 |Entity|Fields|
 |---|---|

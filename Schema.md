@@ -95,3 +95,42 @@ type Mutation {
 
 > NOTE: Note that we cannot use the type as the parameter, like Book for example, otherwise the GraphQL will return an error. Unfortunately, the GraphQL does not support this feature.
 
+Well done. As the result, our Schema will be this below:
+
+```js
+// Schema
+let schema = buildSchema(`
+    type Library {
+        id: ID
+        name: String
+        books: [Book]
+    }
+    type Book {
+        id: ID
+        title: String
+        number: Int
+        author: Author
+    }
+    type Author {
+        id: ID
+        firstname: String
+        lastname: String
+    }
+    type Query {
+        library(id: Int!): Library
+        libraries: [Library]
+        books: [Book]
+        authors: [Author]
+    }
+    type Mutation {
+        createLibrary(name: String!): Library
+        createBook(title: String!, number: Int!, authorId: Int!): Book
+        createAuthor(firstname: String!, lastname: String!): Author
+        linkBook(libraryId: Int!, bookId: Int!): Library
+    }
+`);
+```
+
+In the next step, we will learn how to define our physical data for the application usage.
+- Next: [[Providers]]
+- Previous: [[Rest API]]

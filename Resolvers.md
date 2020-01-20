@@ -85,7 +85,6 @@ createAuthor(params) {
 },
 linkBook(params) {
     let book = providers.books.find(element => element.id == params.bookId);
-
     let library = null;
     providers.libraries.forEach(element => {
         if(element.id == params.libraryId) {

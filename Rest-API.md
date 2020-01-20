@@ -1,6 +1,7 @@
 This is just a step to configure the ExpressJS depencency. In our entrypoint file `index.js`, we will import the dependencies we need and configure the Rest API to listen some port:
 
 ```js
+// Import
 const express = require('express');
 
 // Express

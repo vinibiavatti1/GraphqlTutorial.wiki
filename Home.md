@@ -5,7 +5,7 @@ This is a simple tutorial of the query language [GraphQL](https://graphql.org/).
 ## Knowledge
 For this tutorial we will use NodeJS with javascript language for logic rules, and [expressjs](https://expressjs.com/) for build our Rest API. Check the items bellow to look what you need to know to proceed:
 - NodeJS
-- NPM (NodeJS Package Managment)
+- NPM (NodeJS Package Manager)
 - Javascript
 - ExpressJS
 

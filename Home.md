@@ -10,4 +10,4 @@ For this tutorial we will use NodeJS with javascript language for logic rules, a
 - ExpressJS
 
 ## Getting Started
-- [Next](): Project
+- Next: [[Project]]
